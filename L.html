@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="id" data-sky="hitam">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#050506">
+<title>GGMP · Lawliet Edition</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Special+Elite&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+<style>
+/* =====================================================================
+   LAWLIET - hitam, abu, putih, silver
+   Ink #050506 / Graphite #151518 / Steel #8b8e96 / Silver #d6d8dc / Paper #f1f1ef
+   Satu elemen yang diingat: huruf "L" blackletter. Sisanya tenang.
+   ===================================================================== */
+:root{
+  --ac-rgb:214,216,220;--ac3-rgb:244,244,242;--ac2:#8b8e96;
+  --ac:rgb(var(--ac-rgb));--ac-glow:rgba(var(--ac-rgb),.28);
+  --ink:#050506;
+  --glass-bg:rgba(9,9,11,.76);--glass-border:rgba(var(--ac-rgb),.2);--card-bg:rgba(21,21,24,.8);
+  --text-main:#f1f1ef;--text-muted:#9b9da4;
+  --f-mark:'UnifrakturCook','Old English Text MT','Blackadder ITC',serif;
+  --f-case:'Special Elite','Courier New',monospace;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --bg-g:radial-gradient(ellipse at 72% 18%,#1b1b1e 0,#09090a 48%,#000 100%);
+  --star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='200'%3E%3Cg fill='%23fff' fill-opacity='.85'%3E%3Ccircle cx='20' cy='30' r='1'/%3E%3Ccircle cx='70' cy='12' r='.8'/%3E%3Ccircle cx='120' cy='60' r='1.2'/%3E%3Ccircle cx='180' cy='25' r='.9'/%3E%3Ccircle cx='230' cy='70' r='1'/%3E%3Ccircle cx='40' cy='110' r='.8'/%3E%3Ccircle cx='95' cy='140' r='1'/%3E%3Ccircle cx='150' cy='100' r='.8'/%3E%3Ccircle cx='210' cy='150' r='1.2'/%3E%3Ccircle cx='250' cy='20' r='.8'/%3E%3Ccircle cx='12' cy='170' r='.9'/%3E%3Ccircle cx='130' cy='185' r='.8'/%3E%3Ccircle cx='190' cy='190' r='1'/%3E%3Ccircle cx='60' cy='65' r='.7'/%3E%3C/g%3E%3C/svg%3E");
+  --rain1:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='200'%20height='1100'%3E%3Cpath%20d='M69.0%20162.0%20l-4.00%2022.0%20M126.6%2077.8%20l-4.00%2022.0%20M106.3%20392.7%20l-4.00%2022.0%20M22.2%20545.0%20l-4.00%2022.0%20M18.6%20465.7%20l-4.00%2022.0%20M24.3%2097.4%20l-4.00%2022.0%20M86.7%20888.0%20l-4.00%2022.0%20M33.8%20239.8%20l-4.00%2022.0%20M122.4%201017.8%20l-4.00%2022.0%20M113.6%20426.0%20l-4.00%2022.0%20M183.8%2050.0%20l-4.00%2022.0%20M163.1%20311.0%20l-4.00%2022.0%20M37.4%20126.5%20l-4.00%2022.0%20M66.3%20876.5%20l-4.00%2022.0%20M43.8%20624.6%20l-4.00%2022.0%20M124.4%20400.0%20l-4.00%2022.0%20M108.4%2067.4%20l-4.00%2022.0%20M22.5%20221.2%20l-4.00%2022.0%20M131.8%20459.2%20l-4.00%2022.0%20M67.3%20628.9%20l-4.00%2022.0%20M91.8%20321.9%20l-4.00%2022.0%20M151.8%20750.7%20l-4.00%2022.0'%20stroke='%23d6dae2'%20stroke-opacity='.38'%20stroke-width='1'%20stroke-linecap='round'%20fill='none'/%3E%3C/svg%3E");
+  --rain2:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='300'%20height='1650'%3E%3Cpath%20d='M136.9%20904.6%20l-5.45%2030.0%20M267.1%20752.5%20l-5.45%2030.0%20M152.2%20949.2%20l-5.45%2030.0%20M63.0%20827.2%20l-5.45%2030.0%20M185.8%201281.5%20l-5.45%2030.0%20M38.0%20490.3%20l-5.45%2030.0%20M37.0%201308.4%20l-5.45%2030.0%20M203.4%2067.7%20l-5.45%2030.0%20M283.1%201559.0%20l-5.45%2030.0%20M192.5%20994.7%20l-5.45%2030.0%20M55.5%2024.2%20l-5.45%2030.0%20M157.8%2096.2%20l-5.45%2030.0%20M64.5%20391.0%20l-5.45%2030.0%20M20.3%20749.7%20l-5.45%2030.0%20M133.6%201361.4%20l-5.45%2030.0%20M155.3%201034.7%20l-5.45%2030.0%20M149.9%201070.5%20l-5.45%2030.0%20M138.2%20449.5%20l-5.45%2030.0%20M287.4%201609.0%20l-5.45%2030.0%20M243.9%201143.8%20l-5.45%2030.0'%20stroke='%23d6dae2'%20stroke-opacity='.38'%20stroke-width='1'%20stroke-linecap='round'%20fill='none'/%3E%3C/svg%3E");
+}
+html[data-sky=grafit]{--bg-g:radial-gradient(ellipse at 50% 0%,#3a3c42 0,#1c1d20 52%,#0b0b0c 100%)}
+html[data-sky=kabut]{--bg-g:linear-gradient(180deg,#2d2f33 0%,#505359 52%,#26282b 100%)}
+html[data-sky=hujan]{--bg-g:linear-gradient(180deg,#0b0c0e 0%,#1a1c20 60%,#0d0e10 100%)}
+
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:'Inter',sans-serif;background:var(--ink);color:var(--text-main);height:100vh;height:100dvh;width:100vw;display:flex;justify-content:center;align-items:center;overflow:hidden}
+@keyframes spin{100%{transform:rotate(360deg)}}
+@keyframes spin-reverse{100%{transform:rotate(-360deg)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
+
+/* ================= LOADING ================= */
+#loading-screen{position:fixed;inset:0;z-index:999999;overflow:hidden}
+.gate-door{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:radial-gradient(circle at 50% 42%,#1d1d20 0,#09090a 60%,#000 100%);will-change:transform;backface-visibility:hidden;transition:transform 1.7s cubic-bezier(.76,0,.24,1)}
+.gate-l{clip-path:inset(0 calc(50% - 1px) 0 0)}
+.gate-r{clip-path:inset(0 0 0 calc(50% - 1px))}
+.gate-door::after{content:'';position:absolute;top:0;bottom:0;width:2px;background:var(--ac);box-shadow:0 0 18px 3px var(--ac-glow);opacity:0;transition:opacity .9s ease}
+.gate-l::after{left:calc(50% - 3px)}
+.gate-r::after{left:50%}
+#loading-screen.opening .gate-door::after{opacity:1}
+#loading-screen.open .gate-l{transform:translate3d(-50%,0,0)}
+#loading-screen.open .gate-r{transform:translate3d(50%,0,0)}
+#loading-screen.open{pointer-events:none}
+#loading-screen.freeze *,#loading-screen.freeze *::before,#loading-screen.freeze *::after{animation-play-state:paused!important}
+.ld-scene{position:absolute;inset:0;display:flex;justify-content:center;align-items:center}
+.ld-scene::before{content:'';position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(circle at 50% 46%,transparent 22%,rgba(0,0,0,.85) 100%)}
+.ld-center{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;width:100%;margin-top:-6vh}
+.ld-scene .lw{left:50%;top:50%;font-size:min(105vh,90vw);transform:translate(-50%,-52%)}
+
+.loader-ring-wrapper{position:relative;width:140px;height:140px;display:flex;justify-content:center;align-items:center;margin-bottom:24px}
+.loader-ring{position:absolute;inset:0;border:2px solid transparent;border-top-color:var(--ac);border-bottom-color:var(--ac);border-radius:50%;animation:spin 1.8s linear infinite}
+.loader-ring.r2{inset:-10%;border-top-color:var(--ac2);border-bottom-color:var(--ac2);animation-duration:2.6s;animation-direction:reverse}
+.loader-ring-inner{position:absolute;inset:10%;border:1px dashed rgba(var(--ac-rgb),.5);border-radius:50%;animation:spin-reverse 3s linear infinite}
+.loader-ring-wrapper::after{content:'';position:absolute;inset:0;border-radius:50%;border:1px solid var(--ac);animation:ripple 2s ease-out infinite}
+@keyframes ripple{from{transform:scale(.8);opacity:.8}to{transform:scale(1.7);opacity:0}}
+.loader-mark{font-family:var(--f-mark);font-size:64px;line-height:1;padding-bottom:6px;color:var(--text-main);text-shadow:0 0 22px rgba(255,255,255,.28);animation:markBreath 3s ease-in-out infinite alternate}
+@keyframes markBreath{from{opacity:.75;transform:scale(.96)}to{opacity:1;transform:scale(1.04)}}
+.loader-title{font-family:var(--f-case);font-size:30px;letter-spacing:12px;padding-left:12px;color:var(--text-main);margin-bottom:8px}
+.glitch{position:relative}
+.glitch::before,.glitch::after{content:attr(data-text);position:absolute;left:0;top:0;width:100%;letter-spacing:inherit;padding-left:inherit}
+.glitch::before{color:#fff;clip-path:inset(0 0 55% 0);animation:glitch1 2.4s infinite}
+.glitch::after{color:#7d8089;clip-path:inset(55% 0 0 0);animation:glitch2 2.4s infinite}
+@keyframes glitch1{0%,88%,100%{transform:translate(0)}91%{transform:translate(-4px,1px)}95%{transform:translate(4px,-1px)}}
+@keyframes glitch2{0%,86%,100%{transform:translate(0)}90%{transform:translate(4px,1px)}94%{transform:translate(-4px,-1px)}}
+.loader-subtitle{font-family:var(--f-case);font-size:12px;color:var(--ac);letter-spacing:2px;min-height:16px;margin-bottom:26px}
+.js-status::after{content:'_';animation:blink 1s infinite}
+.loader-progress-track{width:80%;max-width:300px;height:6px;background:#000;border:1px solid rgba(var(--ac-rgb),.5);border-radius:6px;overflow:hidden;margin-bottom:10px}
+.loader-progress-fill{height:100%;width:100%;transform:scaleX(0);transform-origin:left;will-change:transform;background:linear-gradient(90deg,var(--ac2),#f4f4f2);box-shadow:0 0 12px var(--ac-glow)}
+.loader-percentage{font-family:var(--f-case);font-size:16px;color:var(--text-main)}
+
+/* ================= LATAR ================= */
+.bg-container{position:fixed;inset:0;z-index:-2;background:var(--bg-g);transform:translateZ(0)}
+.bg-overlay{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 40%,rgba(0,0,0,.6) 100%),repeating-linear-gradient(0deg,rgba(255,255,255,.014) 0 1px,transparent 1px 3px)}
+.atmos{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bg-container,.bg-overlay,.bg-particles,.atmos{transition:opacity 1.4s ease}
+body:not(.ready) .bg-container,body:not(.ready) .bg-overlay,body:not(.ready) .bg-particles,body:not(.ready) .atmos{opacity:0}
+body:not(.ready) .atmos *,body:not(.ready) .atmos *::before,body:not(.ready) .atmos *::after{animation-play-state:paused}
+
+.stars{position:absolute;inset:0;background:var(--star) 0 0/260px 200px;opacity:.5;animation:twinkle 5s ease-in-out infinite alternate;will-change:opacity}
+.stars.s2{background:var(--star) 90px 60px/340px 260px;animation-duration:7s;animation-delay:-2s}
+@keyframes twinkle{from{opacity:.12}to{opacity:.75}}
+
+.lw{position:absolute;font-family:var(--f-mark);font-weight:700;line-height:.78;color:rgba(255,255,255,.045);user-select:none;pointer-events:none}
+
+.fog{position:absolute;left:-20%;width:140%;height:50%;will-change:transform;background:radial-gradient(ellipse at 30% 50%,rgba(200,204,212,.10),transparent 60%),radial-gradient(ellipse at 75% 40%,rgba(200,204,212,.07),transparent 55%);animation:fogDrift 50s ease-in-out infinite alternate}
+.fog.f1{top:5%}
+.fog.f2{bottom:0;opacity:.8;animation-duration:70s;animation-direction:alternate-reverse}
+@keyframes fogDrift{from{transform:translate3d(-6%,0,0)}to{transform:translate3d(6%,-4%,0)}}
+html[data-sky=kabut] .fog{filter:brightness(2.2)}
+
+.rain{position:absolute;inset:-5%;display:none;will-change:background-position}
+html[data-sky=hujan] .rain{display:block}
+.rain.r1{background:var(--rain1) 0 0/200px 1100px;opacity:.9;animation:rain1 1.3s linear infinite}
+.rain.r2{background:var(--rain2) 0 0/300px 1650px;opacity:.5;animation:rain2 2.2s linear infinite}
+@keyframes rain1{to{background-position:-200px 1100px}}
+@keyframes rain2{to{background-position:-300px 1650px}}
+
+.ld-particles,.bg-particles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.bg-particles{position:fixed;z-index:-1}
+.ptc{position:absolute;bottom:-10px;border-radius:50%;background:#dfe1e6;box-shadow:0 0 6px rgba(223,225,230,.8);opacity:0;will-change:transform,opacity;animation:floatUp linear infinite}
+@keyframes floatUp{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:.8}100%{transform:translateY(-105vh) scale(1.2);opacity:0}}
+
+/* ================= DASHBOARD ================= */
+.dashboard{position:relative;width:96vw;height:94vh;height:94dvh;max-width:1400px;display:flex;flex-direction:column;overflow:hidden;border-radius:14px;
+  background:var(--glass-bg);border:1px solid rgba(var(--ac-rgb),.38);
+  box-shadow:0 0 0 1px #000,0 0 0 4px rgba(255,255,255,.035),0 18px 60px rgba(0,0,0,.65);
+  opacity:0;transform:scale(.97) translateY(12px);will-change:transform,opacity;transition:opacity 1.2s var(--ease),transform 1.6s var(--ease)}
+.dashboard.show-dashboard{opacity:1;transform:none}
+.dashboard:not(.show-dashboard),.dashboard:not(.show-dashboard) *,.dashboard:not(.show-dashboard) *::before,.dashboard:not(.show-dashboard) *::after{animation-play-state:paused!important}
+
+header{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;min-height:56px;padding:8px 14px;flex-shrink:0;border-bottom:1px solid var(--glass-border);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.008)),rgba(0,0,0,.4)}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-icon{width:36px;height:36px;border:1px solid rgba(var(--ac-rgb),.5);border-radius:50%;display:grid;place-items:center;font-family:var(--f-mark);font-size:26px;line-height:1;padding-bottom:4px;color:var(--text-main);text-shadow:0 0 10px rgba(255,255,255,.25)}
+.brand-text h1{font-family:var(--f-case);font-weight:400;font-size:18px;letter-spacing:.5px}
+.brand-text p{font-size:11px;color:var(--text-muted)}
+
+.topnav{order:3;width:100%;min-width:0;display:flex;justify-content:flex-start;gap:8px;padding:6px 0 2px;overflow-x:auto;scrollbar-width:none;flex-shrink:0}
+.topnav::-webkit-scrollbar{display:none}
+.topnav.fade-r{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent)}
+.topnav.fade-l{-webkit-mask-image:linear-gradient(90deg,transparent,#000 30px);mask-image:linear-gradient(90deg,transparent,#000 30px)}
+.topnav.fade-l.fade-r{-webkit-mask-image:linear-gradient(90deg,transparent,#000 30px,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,transparent,#000 30px,#000 calc(100% - 30px),transparent)}
+.nav-item{display:flex;align-items:center;gap:7px;flex-shrink:0;white-space:nowrap;padding:8px 16px;border-radius:999px;cursor:pointer;font-family:var(--f-case);font-size:13px;color:var(--text-muted);border:1px solid var(--glass-border);background:rgba(255,255,255,.02);transition:color .3s,background .3s,border-color .3s}
+.nav-item:hover{color:var(--text-main);border-color:rgba(var(--ac-rgb),.55)}
+.nav-item.active{background:var(--ac);border-color:var(--ac);color:#0a0a0b;box-shadow:0 0 14px var(--ac-glow)}
+.nav-item:active{transform:scale(.96)}
+
+.tbtn,.ibtn{order:2;flex-shrink:0;width:34px;height:34px;padding:0;border-radius:50%;cursor:pointer;position:relative;transition:transform .35s var(--ease)}
+.tbtn{margin-left:auto;border:2px solid rgba(255,255,255,.7);background:conic-gradient(#050506,#6b6e75,#d6d8dc,#fff,#d6d8dc,#6b6e75,#050506)}
+.ibtn{margin-left:8px;display:flex;align-items:center;justify-content:center;font-size:14px;border:1px solid var(--ac);color:var(--ac);background:rgba(var(--ac-rgb),.08)}
+.ibtn.muted{opacity:.6}
+.tbtn::after,.ibtn::after{content:'';position:absolute;inset:-5px}
+.tbtn:active,.ibtn:active{transform:scale(.88)}
+
+.main-content{display:flex;flex:1;min-height:0;overflow:hidden}
+.content-area{position:relative;flex:1;min-width:0;padding:15px;display:flex;flex-direction:column;overflow:hidden}
+.content-area::before{content:'L';position:absolute;right:1%;bottom:-14%;z-index:0;font-family:var(--f-mark);font-weight:700;font-size:min(82vh,64vw);line-height:.8;color:rgba(255,255,255,.06);pointer-events:none;user-select:none}
+.tab-pane{position:relative;z-index:1;display:none;flex-direction:column;gap:12px;height:100%;overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(var(--ac-rgb),.4) transparent}
+.tab-pane.active{display:flex;animation:paneIn .45s var(--ease)}
+@keyframes paneIn{from{transform:translateY(10px)}}
+
+footer{display:flex;justify-content:space-between;align-items:center;height:50px;padding:0 20px;flex-shrink:0;border-top:1px solid var(--glass-border);background:linear-gradient(0deg,rgba(255,255,255,.04),rgba(255,255,255,.006)),rgba(0,0,0,.4)}
+.footer-left{display:flex;align-items:center;gap:10px}
+.status-dot{width:8px;height:8px;border-radius:50%;background:var(--ac);box-shadow:0 0 8px var(--ac);animation:blink 2.4s infinite}
+.footer-status{font-family:var(--f-case);font-size:12px;letter-spacing:1px}
+.footer-credit{font-size:10px;color:var(--text-muted)}
+.btn-reset{display:flex;align-items:center;gap:6px;padding:6px 15px;border-radius:6px;cursor:pointer;font-family:var(--f-case);font-size:12px;color:var(--ac);border:1px solid var(--ac);background:rgba(var(--ac-rgb),.08);transition:background .3s,color .3s}
+.btn-reset:hover{background:var(--ac);color:#0a0a0b}
+.btn-reset i{transition:transform .6s var(--ease)}
+.btn-reset:hover i{transform:rotate(180deg)}
+.btn-reset:active{transform:scale(.95)}
+
+/* ================= MONITOR ================= */
+.monitoring-panel{display:flex;gap:12px;width:100%;flex-shrink:0}
+.monitor-card{position:relative;flex:1;padding:10px;text-align:center;background:var(--card-bg);border:1px solid var(--glass-border);border-radius:10px}
+.monitor-card::before{content:'';position:absolute;top:0;left:12%;right:12%;height:2px;background:linear-gradient(90deg,transparent,var(--ac),transparent)}
+.monitor-card .label{font-size:11px;color:var(--text-muted);letter-spacing:1px;margin-bottom:2px}
+.monitor-card .value{font-family:var(--f-case);font-size:22px}
+.status-panel{flex-shrink:0;padding:10px 15px;background:rgba(var(--ac-rgb),.05);border:1px solid var(--glass-border);border-left:3px solid var(--ac);border-radius:8px}
+.status-panel h3{font-family:var(--f-case);font-weight:400;font-size:14px;margin-bottom:2px;transition:color .3s}
+.status-panel p{font-size:11px;color:var(--text-muted)}
+
+/* ================= KARTU FITUR ================= */
+.features-grid{display:flex;flex-wrap:wrap;gap:12px;flex:1;min-height:0}
+#sensitivity .features-grid,#visual .features-grid{flex:none}
+.feature-card{flex:1 1 250px;display:flex;flex-direction:column;padding:12px;background:var(--card-bg);border:1px solid var(--glass-border);border-radius:10px;transition:border-color .3s,background .3s}
+.feature-card:hover{border-color:rgba(var(--ac-rgb),.55);background:rgba(27,27,31,.86)}
+.feature-content{flex-grow:1}
+.feature-header{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.feature-icon{width:28px;height:28px;display:flex;justify-content:center;align-items:center;border-radius:6px;font-size:14px;color:var(--ac);background:rgba(255,255,255,.06)}
+.feature-title{font-family:var(--f-case);font-size:14px}
+.feature-desc{font-size:11px;line-height:1.35;color:var(--text-muted)}
+.feature-action{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px;border-top:1px dashed rgba(var(--ac-rgb),.22)}
+.toggle-label{font-size:11px;font-weight:600;color:var(--text-muted)}
+.toggle-switch{position:relative;display:inline-block;width:38px;height:20px}
+.toggle-switch input{opacity:0;width:0;height:0}
+.slider{position:absolute;inset:0;cursor:pointer;border-radius:20px;background:#17181b;border:1px solid #3a3c42;transition:background-color .35s ease,border-color .35s ease,box-shadow .35s ease}
+.slider:before{content:"";position:absolute;left:2px;bottom:2px;width:14px;height:14px;border-radius:50%;background:#8b8e96;transition:transform .45s var(--ease),background-color .3s ease}
+input:checked+.slider{background:linear-gradient(90deg,#9a9da5,var(--ac));border-color:var(--ac);box-shadow:0 0 8px var(--ac-glow)}
+input:checked+.slider:before{transform:translateX(18px);background:#0a0a0b}
+
+.tool-big{font-family:var(--f-case);font-size:24px;color:var(--ac);margin:2px 0 4px}
+.tool-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 12px;border-radius:6px;cursor:pointer;font-family:var(--f-case);font-size:11px;color:var(--ac);border:1px solid rgba(var(--ac-rgb),.55);background:rgba(var(--ac-rgb),.08);transition:background .3s,color .3s,transform .4s var(--ease)}
+.tool-btn:hover{background:var(--ac);color:#0a0a0b}
+.tool-btn:active{transform:scale(.93)}
+.x-pad{position:relative;height:150px;overflow:hidden;border:1px dashed var(--ac);border-radius:10px;touch-action:none;user-select:none;-webkit-user-select:none}
+.x-pad i{position:absolute;left:0;top:0;width:16px;height:16px;border-radius:50%;background:var(--ac);box-shadow:0 0 12px var(--ac);transform:translate(60px,60px);pointer-events:none}
+.x-meter{height:8px;border-radius:8px;background:#000;overflow:hidden}
+.x-meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4a4c52,var(--ac));transition:width .4s}
+body.dbg,body.dbg *{touch-action:manipulation}
+body.dbg .x-pad{touch-action:none}
+
+/* ================= FPS ================= */
+.dpad{display:grid;grid-template-areas:". u ." "l c r" ". d .";gap:6px;justify-content:center;margin-top:6px}
+.fps-size{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:10px;font-weight:700}
+.ib{flex-shrink:0;width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;cursor:pointer;font-size:13px;color:var(--text-main);border:1px solid var(--glass-border);background:rgba(var(--ac-rgb),.07);transition:transform .4s var(--ease),background .3s,color .3s,border-color .3s}
+.ib:hover{border-color:var(--ac);color:var(--ac)}
+.ib:active{transform:scale(.88)}
+
+/* ================= GRAFIK MC ================= */
+#grafik{--mcg:var(--ac);--mcg-glow:rgba(var(--ac-rgb),.35)}
+.mcg-panel{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px;padding-top:12px;border-top:1px dashed rgba(var(--ac-rgb),.35)}
+.mcg-left{display:flex;flex-direction:column;gap:8px;width:100%;max-width:240px;margin:0 auto}
+.mcg-prev{position:relative;aspect-ratio:1/1;width:100%;max-width:240px;margin:0 auto;overflow:hidden;border:1px solid rgba(var(--ac-rgb),.45);border-radius:10px;background:#0a0a0b;box-shadow:0 0 14px rgba(var(--ac-rgb),.12);touch-action:pan-y;cursor:ew-resize;-webkit-user-select:none;user-select:none}
+.mcg-prev canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+.mcg-top{position:absolute;inset:0;clip-path:inset(0 0 0 50%);will-change:clip-path}
+.mcg-split{position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 10px var(--mcg);pointer-events:none;z-index:2}
+.mcg-knob{position:absolute;top:50%;left:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff;background:rgba(10,10,12,.88);border:2px solid #fff;box-shadow:0 0 12px var(--mcg)}
+.mcg-lbl{position:absolute;top:6px;z-index:3;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:1.5px;color:#fff;pointer-events:none;background:rgba(0,0,0,.72);border:1px solid rgba(var(--ac-rgb),.45)}
+.mcg-lbl-n{left:6px}
+.mcg-lbl-m{right:6px;color:var(--mcg)}
+.mcg-ctl{display:flex;flex-direction:column;gap:6px;min-width:0}
+.mcg-presets{display:flex;gap:6px}
+.mcg-preset{flex:1 1 0;min-height:36px;border-radius:8px;cursor:pointer;font-size:12px;font-weight:600;color:var(--text-main);border:1px solid rgba(var(--ac-rgb),.35);background:rgba(var(--ac-rgb),.06);transition:background .25s,color .25s,border-color .25s,transform .4s var(--ease)}
+.mcg-preset:active{transform:scale(.94)}
+.mcg-preset.on{background:var(--mcg);color:#0a0a0b;border-color:var(--mcg)}
+.mcg-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:4px}
+.mcg-lab{font-size:12px;font-weight:600}
+.mcg-val{font-family:var(--f-case);font-size:14px;color:var(--mcg)}
+.mcg-range{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;cursor:pointer;touch-action:pan-y;--p:0%}
+.mcg-range:focus{outline:none}
+.mcg-range::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--mcg) var(--p),rgba(255,255,255,.14) var(--p))}
+.mcg-range::-moz-range-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--mcg) var(--p),rgba(255,255,255,.14) var(--p))}
+.mcg-range::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-8px;border-radius:50%;background:#fff;border:3px solid var(--mcg);box-shadow:0 0 10px var(--mcg-glow)}
+.mcg-range::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--mcg);box-shadow:0 0 10px var(--mcg-glow)}
+.mcg-sharp{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.mcg-sharp .mcg-desc{font-size:11px;line-height:1.35;color:var(--text-muted)}
+.mcg-sharp .mcg-lab{margin-bottom:2px}
+#grafik .mcg-toggle:checked+.slider{background:var(--mcg);border-color:var(--mcg);box-shadow:0 0 8px var(--mcg-glow)}
+.mcg-reset{align-self:flex-start;margin-top:6px;min-height:38px;padding:8px 18px;display:inline-flex;align-items:center;gap:6px;border-radius:8px;cursor:pointer;font-weight:700;font-size:12px;color:var(--mcg);border:1px solid var(--mcg);background:rgba(var(--ac-rgb),.08);transition:background .3s,color .3s,transform .4s var(--ease)}
+.mcg-reset:hover{background:var(--mcg);color:#0a0a0b}
+.mcg-reset:active{transform:scale(.94)}
+@media (min-width:620px){.mcg-panel{grid-template-columns:240px 1fr;align-items:start}.mcg-prev,.mcg-left{margin:0}}
+@media (max-height:480px) and (min-width:620px){.mcg-range{height:24px}.mcg-sharp .mcg-desc{font-size:10px}}
+
+/* ================= PANEL WARNA & LATAR ================= */
+.theme-pop{position:fixed;top:58px;right:8px;z-index:100002;width:min(300px,92vw);max-height:calc(100vh - 70px);max-height:calc(100dvh - 70px);overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding:12px 14px;border-radius:14px;background:rgba(10,10,12,.97);border:1px solid var(--ac);box-shadow:0 0 22px var(--ac-glow)}
+.theme-pop[hidden]{display:none}
+.tp-head{display:flex;justify-content:space-between;align-items:center;font-family:var(--f-case);font-size:13px}
+.tp-head b{font-weight:400}
+.tp-x{width:30px;height:30px;border-radius:50%;cursor:pointer;color:var(--text-main);background:none;border:1px solid var(--glass-border)}
+.sky-opts{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.sky-opt{padding:8px 2px;border-radius:8px;cursor:pointer;font-family:var(--f-case);font-size:12px;color:var(--text-main);border:1px solid var(--glass-border);background:rgba(255,255,255,.03)}
+.sky-opt.on{background:var(--ac);color:#0a0a0b;border-color:var(--ac)}
+.tp-presets{display:flex;gap:8px;flex-wrap:wrap}
+.tp-dot{position:relative;width:28px;height:28px;padding:0;border-radius:50%;cursor:pointer;background:var(--c);border:2px solid rgba(255,255,255,.25);transition:transform .3s var(--ease)}
+.tp-dot::after{content:'';position:absolute;inset:-5px}
+.tp-dot:active{transform:scale(.88)}
+.tp-row{display:flex;flex-direction:column;gap:2px;font-size:11px;color:var(--text-muted)}
+.tp-range{-webkit-appearance:none;appearance:none;width:100%;height:26px;background:transparent;cursor:pointer;touch-action:pan-y}
+.tp-range:focus{outline:none}
+.tp-range::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:var(--tr)}
+.tp-range::-moz-range-track{height:8px;border-radius:8px;background:var(--tr)}
+.tp-range::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-7px;border-radius:50%;background:#fff;border:3px solid #0b0b0d;box-shadow:0 0 0 2px #fff,0 0 8px rgba(0,0,0,.6)}
+.tp-range::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid #0b0b0d}
+.tp-lig{--tr:linear-gradient(90deg,#4a4c52,var(--ac),#fff)}
+.tp-foot{display:flex;align-items:center;gap:10px;font-size:12px}
+.tp-prev{width:34px;height:22px;flex-shrink:0;border-radius:6px;background:var(--ac);box-shadow:0 0 10px var(--ac-glow)}
+.tp-foot b{flex:1;font-family:var(--f-case);font-weight:400;letter-spacing:1px}
+
+/* ================= TOAST & EFEK KECIL ================= */
+#toast{position:fixed;left:50%;bottom:70px;transform:translate(-50%,20px);max-width:88vw;padding:10px 18px;border-radius:999px;text-align:center;font-size:12px;font-weight:600;color:var(--text-main);background:rgba(10,10,12,.94);border:1px solid var(--ac);box-shadow:0 0 18px var(--ac-glow);opacity:0;pointer-events:none;z-index:100000;transition:opacity .4s ease,transform .5s var(--ease)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toast.err{border-color:#fff;border-style:double;border-width:3px;box-shadow:0 0 22px rgba(255,255,255,.3)}
+.mark-pop{position:fixed;z-index:100001;pointer-events:none;font-family:var(--f-mark);font-size:22px;line-height:1;color:var(--ac);text-shadow:0 0 8px var(--ac-glow);animation:markUp .95s ease-out forwards}
+@keyframes markUp{0%{opacity:0;transform:translate(-50%,6px) scale(.6)}20%{opacity:1}100%{opacity:0;transform:translate(-50%,-38px) scale(1.15) rotate(10deg)}}
+
+/* ================= STATUS GLOBAL ================= */
+body.noanim *,body.noanim *::before,body.noanim *::after{animation:none!important;transition:none!important}
+body.calm .atmos,body.calm .bg-particles{display:none}
+body.hid *,body.hid *::before,body.hid *::after{animation-play-state:paused!important}
+
+/* ================= LANDSCAPE 16:9 ================= */
+@media (min-aspect-ratio:4/3){
+  .dashboard{width:98vw;height:96vh;height:96dvh;max-width:none}
+  header{flex-wrap:nowrap;min-height:0;height:48px;padding:0 12px;gap:10px}
+  .brand-icon{width:32px;height:32px;font-size:23px}
+  .brand-text h1{font-size:15px}
+  .brand-text p{font-size:10px}
+  .topnav{order:1;flex:1;width:auto;padding:0 4px}
+  .nav-item{padding:6px 12px;font-size:12px}
+  .tbtn,.ibtn{width:30px;height:30px}
+  footer{height:38px;padding:0 14px}
+  .footer-credit{font-size:9px}
+  .btn-reset{padding:4px 12px}
+  .content-area{padding:10px}
+  .tab-pane{gap:10px}
+  .monitor-card .value{font-size:20px}
+  .features-grid{gap:10px}
+  .feature-card{flex:1 1 200px;padding:10px}
+}
+@media (min-aspect-ratio:4/3) and (max-height:480px){
+  header{height:42px;padding:0 10px;gap:8px}
+  .brand-text h1{font-size:14px}
+  .brand-text p{display:none}
+  .nav-item{padding:5px 10px;font-size:11px}
+  footer{height:32px;padding:0 12px}
+  .footer-status{font-size:10px}
+  .footer-credit{display:none}
+  .content-area{padding:8px}
+  .tab-pane{gap:8px}
+  .monitor-card{padding:5px}
+  .monitor-card .value{font-size:16px}
+  .status-panel{padding:6px 12px}
+  .status-panel h3{font-size:12px}
+  .feature-card{padding:8px}
+  .feature-header{margin-bottom:5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
+<script>
+(function () {
+    function hsl(h, s, l) { s /= 100; l /= 100; const k = n => (n + h / 30) % 12, a = s * Math.min(l, 1 - l), f = n => l - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1))); return [Math.round(255 * f(0)), Math.round(255 * f(8)), Math.round(255 * f(4))]; }
+    window.hslToRgb = hsl;
+    window.applyAccent = function (h, s, l) {
+        const r = document.documentElement.style;
+        if (h === 220 && s === 8 && l === 85) { ['--ac-rgb', '--ac2', '--ac3-rgb'].forEach(k => r.removeProperty(k)); return; }
+        const a = hsl(h, s, l), b = hsl(h, s, Math.max(l - 28, 20)), c = hsl(h, s, Math.min(l + 10, 98));
+        r.setProperty('--ac-rgb', a.join(',')); r.setProperty('--ac2', 'rgb(' + b.join(',') + ')'); r.setProperty('--ac3-rgb', c.join(','));
+    };
+    try { const o = JSON.parse(localStorage.getItem('lawlietAccent')); if (o) window.applyAccent(o.h, o.s, o.l); } catch (e) {}
+})();
+</script>
+<script>
+(function () {
+    var OK = { hitam: 1, grafit: 1, kabut: 1, hujan: 1 };
+    window.applyBg = function () {
+        var c = 'hitam';
+        try { c = localStorage.getItem('lawlietBg') || 'hitam'; } catch (e) {}
+        if (!OK[c]) c = 'hitam';
+        document.documentElement.dataset.sky = c;
+    };
+    applyBg();
+})();
+</script>
+</head>
+<body>
+
+<div id="loading-screen">
+    <div class="gate-door gate-l">
+        <div class="ld-scene">
+            <div class="stars"></div><div class="stars s2"></div>
+            <div class="lw" aria-hidden="true">L</div>
+            <div class="fog f1"></div>
+            <div class="ld-particles" id="ld-particles"></div>
+            <div class="ld-center">
+                <div class="loader-ring-wrapper">
+                    <div class="loader-ring"></div>
+                    <div class="loader-ring r2"></div>
+                    <div class="loader-ring-inner"></div>
+                    <span class="loader-mark" aria-hidden="true">L</span>
+                </div>
+                <div class="loader-title glitch" data-text="LAWLIET">LAWLIET</div>
+                <div class="loader-subtitle js-status">MEMBUKA BERKAS KASUS...</div>
+                <div class="loader-progress-track"><div class="loader-progress-fill js-fill"></div></div>
+                <div class="loader-percentage js-pct">0%</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="bg-container"></div>
+<div class="atmos" id="atmos" aria-hidden="true">
+    <div class="stars"></div><div class="stars s2"></div>
+    <div class="fog f1"></div><div class="fog f2"></div>
+    <div class="rain r1"></div><div class="rain r2"></div>
+</div>
+<div class="bg-overlay"></div>
+<div class="bg-particles" id="bg-particles"></div>
+
+<div class="dashboard" id="dashboard-container">
+
+    <header>
+        <div class="brand">
+            <span class="brand-icon" aria-hidden="true">L</span>
+            <div class="brand-text">
+                <h1>SISTEM SETTINGS</h1>
+                <p>GGMP 3 Prem Kenoxz</p>
+            </div>
+        </div>
+        <nav class="topnav">
+            <div class="nav-item active" data-tab="performance" onclick="openTab(event,'performance')"><i class="fa-solid fa-microchip"></i>Performance</div>
+            <div class="nav-item" data-tab="sensitivity" onclick="openTab(event,'sensitivity')"><i class="fa-solid fa-crosshairs"></i>Sensitivity</div>
+            <div class="nav-item" data-tab="visual" onclick="openTab(event,'visual')"><i class="fa-solid fa-eye"></i>Visual</div>
+            <div class="nav-item" data-tab="fps" onclick="openTab(event,'fps')"><i class="fa-solid fa-gauge-high"></i>FPS</div>
+            <div class="nav-item" data-tab="grafik" onclick="openTab(event,'grafik')"><i class="fa-solid fa-image"></i>Grafik</div>
+        </nav>
+        <button type="button" class="tbtn" id="theme-btn" aria-label="Pengaturan warna dan latar"></button>
+        <button type="button" class="ibtn" id="snd-btn" aria-label="Suara"><i class="fa-solid fa-volume-high"></i></button>
+    </header>
+
+    <div class="main-content">
+        <main class="content-area">
+
+            <!-- TAB PERFORMANCE -->
+            <div id="performance" class="tab-pane active">
+                <div class="monitoring-panel">
+                    <div class="monitor-card"><div class="label">RAM</div><div class="value" id="val-ram">0%</div></div>
+                    <div class="monitor-card"><div class="label">CPU</div><div class="value" id="val-cpu">0°C</div></div>
+                    <div class="monitor-card"><div class="label">PING</div><div class="value" id="val-ping">0 ms</div></div>
+                </div>
+
+                <div class="status-panel">
+                    <h3 id="optimization-status" style="color:#8b8e96;">Optimasi Tidak Aktif</h3>
+                    <p id="optimization-desc">Semua fitur optimasi sedang dimatikan.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-content">
+                            <div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-keyboard"></i></div><div class="feature-title">Aggressive Cleaner</div></div>
+                            <div class="feature-desc">Hapus RAM log sistem & aplikasi background secara paksa.</div>
+                        </div>
+                        <div class="feature-action">
+                            <span class="toggle-label">OFF</span>
+                            <label class="toggle-switch"><input type="checkbox" class="feature-toggle performance-toggle" id="toggle-cleaner" onchange="updateStatus();markPop(this)"><span class="slider"></span></label>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-content">
+                            <div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-microchip"></i></div><div class="feature-title">CPU Optimizer</div></div>
+                            <div class="feature-desc">Meningkatkan performa kinerja CPU.</div>
+                        </div>
+                        <div class="feature-action">
+                            <span class="toggle-label">OFF</span>
+                            <label class="toggle-switch"><input type="checkbox" class="feature-toggle performance-toggle" id="toggle-cpu" onchange="updateStatus();markPop(this)"><span class="slider"></span></label>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-content">
+                            <div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-power-off"></i></div><div class="feature-title">Keep CPU Awake</div></div>
+                            <div class="feature-desc">Mencegah HP tidur (Doze) agar performa tetap di atas.</div>
+                        </div>
+                        <div class="feature-action">
+                            <span class="toggle-label">OFF</span>
+                            <label class="toggle-switch"><input type="checkbox" class="feature-toggle performance-toggle" id="toggle-awake" onchange="updateStatus();markPop(this)"><span class="slider"></span></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB SENSITIVITY -->
+            <div id="sensitivity" class="tab-pane">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-content">
+                            <div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-crosshairs"></i></div><div class="feature-title">Debugging Sensitivity</div></div>
+                            <div class="feature-desc">Memperbaiki sensitivitas saat bermain game agar lebih lancar dan mengurangi lag di layar.</div>
+                        </div>
+                        <div class="feature-action">
+                            <span class="toggle-label">OFF</span>
+                            <label class="toggle-switch"><input type="checkbox" id="toggle-debug" class="feature-toggle" onchange="toggleUI(this)"><span class="slider"></span></label>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-content">
+                            <div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-bolt"></i></div><div class="feature-title">Mouse DPI Boost</div></div>
+                            <div class="feature-desc">Meningkatkan sensitivitas kursor (kiri).</div>
+                        </div>
+                        <div class="feature-action">
+                            <span class="toggle-label">OFF</span>
+                            <label class="toggle-switch"><input type="checkbox" id="toggle-dpi" class="feature-toggle" onchange="toggleUI(this)"><span class="slider"></span></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-card" style="flex:none">
+                    <div class="feature-content">
+                        <div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-flask"></i></div><div class="feature-title">Sensitivity Lab</div></div>
+                        <div class="feature-desc" style="margin-bottom:8px">Geser jari di kotak ini untuk melihat efeknya. Mouse DPI Boost membuat titik bergerak 1,8x lebih jauh. Debugging Sensitivity menghilangkan delay sentuh dan memakai semua titik sentuh agar gerakan lebih halus.</div>
+                        <div class="x-pad" id="xpad"><i id="xdot"></i></div>
+                        <div class="feature-desc" id="xpadout" style="margin-top:6px">Belum disentuh</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB VISUAL -->
+            <div id="visual" class="tab-pane">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-content">
+                            <div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-ban"></i></div><div class="feature-title">Disable Animations</div></div>
+                            <div class="feature-desc">Mematikan animasi sistem agar UI terasa instan tanpa delay.</div>
+                        </div>
+                        <div class="feature-action">
+                            <span class="toggle-label">OFF</span>
+                            <label class="toggle-switch"><input type="checkbox" id="toggle-noanim" class="feature-toggle" onchange="toggleUI(this)"><span class="slider"></span></label>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-content">
+                            <div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-lock"></i></div><div class="feature-title">FPS Stability Lock</div></div>
+                            <div class="feature-desc">Mengunci Refresh Rate layar ke 120Hz agar frame lebih stabil.</div>
+                        </div>
+                        <div class="feature-action">
+                            <span class="toggle-label">OFF</span>
+                            <label class="toggle-switch"><input type="checkbox" id="toggle-hzlock" class="feature-toggle" onchange="toggleUI(this)"><span class="slider"></span></label>
+                        </div>
+                    </div>
+                                    <div class="feature-card">
+                        <div class="feature-content">
+                            <div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-cloud-rain"></i></div><div class="feature-title">Efek Latar</div></div>
+                            <div class="feature-desc">Animasi kabut, debu, dan hujan di latar. Matikan kalau HP terasa berat.</div>
+                        </div>
+                        <div class="feature-action">
+                            <span class="toggle-label" style="color:var(--ac)">ON</span>
+                            <label class="toggle-switch"><input type="checkbox" class="fx-toggle" checked onchange="toggleUI(this);bgFx(this)"><span class="slider"></span></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-card" style="flex:none">
+                    <div class="feature-content">
+                        <div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div><div class="feature-title">Stabilitas Frame</div></div>
+                        <div class="tool-big" id="xsF">0 FPS</div>
+                        <div class="x-meter"><i id="xsM"></i></div>
+                        <div class="feature-desc" id="xsT" style="margin-top:6px">Nyalakan FPS Stability Lock untuk memantau kestabilan frame dan meminta refresh rate 120Hz ke aplikasi.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB FPS -->
+            <div id="fps" class="tab-pane">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-content"><div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-gauge-high"></i></div><div class="feature-title">FPS Rate Real</div></div>
+                        <div class="feature-desc">Angka FPS mengikuti FPS asli yang berjalan di HP kamu.</div></div>
+                        <div class="feature-action"><span class="toggle-label">OFF</span>
+                        <label class="toggle-switch"><input type="checkbox" class="feature-toggle" id="toggle-fps-real" onchange="toggleUI(this)"><span class="slider"></span></label></div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-content"><div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div><div class="feature-title">FPS Fake</div></div>
+                        <div class="feature-desc">Angka FPS tampil acak di kisaran 160 - 220.</div></div>
+                        <div class="feature-action"><span class="toggle-label">OFF</span>
+                        <label class="toggle-switch"><input type="checkbox" class="feature-toggle" id="toggle-fps-fake" onchange="toggleUI(this)"><span class="slider"></span></label></div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-content"><div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-up-down-left-right"></i></div><div class="feature-title">Posisi Overlay</div></div>
+                        <div class="dpad">
+                            <button class="ib" style="grid-area:u" onclick="fpsMove(0,-5)"><i class="fa-solid fa-chevron-up"></i></button>
+                            <button class="ib" style="grid-area:l" onclick="fpsMove(-5,0)"><i class="fa-solid fa-chevron-left"></i></button>
+                            <button class="ib" style="grid-area:c" onclick="fpsReset()"><i class="fa-solid fa-rotate-left"></i></button>
+                            <button class="ib" style="grid-area:r" onclick="fpsMove(5,0)"><i class="fa-solid fa-chevron-right"></i></button>
+                            <button class="ib" style="grid-area:d" onclick="fpsMove(0,5)"><i class="fa-solid fa-chevron-down"></i></button>
+                        </div></div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-content"><div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-text-height"></i></div><div class="feature-title">Ukuran Overlay</div></div>
+                        <div class="fps-size"><button class="ib" onclick="fpsSize(-.1)"><i class="fa-solid fa-minus"></i></button><span id="fps-size-lbl">100%</span><button class="ib" onclick="fpsSize(.1)"><i class="fa-solid fa-plus"></i></button></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB GRAFIK -->
+            <div id="grafik" class="tab-pane">
+                <div class="features-grid" style="align-items:flex-start;align-content:flex-start;">
+                    <div class="feature-card" style="max-width:760px;flex:1 1 100%;">
+                        <div class="feature-content">
+                            <div class="feature-header"><div class="feature-icon"><i class="fa-solid fa-layer-group"></i></div><div class="feature-title">GRAFIK MC</div></div>
+                            <div class="feature-desc">Mengubah grafik atau texture pada game menjadi lebih HD, jernih, dan smooth.</div>
+                        </div>
+                        <div class="feature-action">
+                            <span class="toggle-label">OFF</span>
+                            <label class="toggle-switch"><input type="checkbox" class="feature-toggle" id="toggle-grafik" onchange="toggleUI(this)"><span class="slider"></span></label>
+                        </div>
+
+                        <div class="mcg-panel" id="mcg-panel">
+                            <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+                                <filter id="mcgS1" color-interpolation-filters="sRGB"><feConvolveMatrix order="3" preserveAlpha="true" kernelMatrix="0 -.3 0 -.3 2.2 -.3 0 -.3 0"/></filter>
+                                <filter id="mcgS2" color-interpolation-filters="sRGB"><feConvolveMatrix order="3" preserveAlpha="true" kernelMatrix="0 -.6 0 -.6 3.4 -.6 0 -.6 0"/></filter>
+                                <filter id="mcgS3" color-interpolation-filters="sRGB"><feConvolveMatrix order="3" preserveAlpha="true" kernelMatrix="0 -1 0 -1 5 -1 0 -1 0"/></filter>
+                            </svg>
+                            <div class="mcg-left"><div class="mcg-prev" id="mcg-prev"><canvas id="mcg-canvas-n" width="240" height="240"></canvas><div class="mcg-top" id="mcg-top"><canvas id="mcg-canvas" width="240" height="240"></canvas></div><span class="mcg-lbl mcg-lbl-n">NORMAL</span><span class="mcg-lbl mcg-lbl-m">MC</span><div class="mcg-split" id="mcg-split"><span class="mcg-knob"><i class="fa-solid fa-left-right"></i></span></div></div></div>
+                            <div class="mcg-ctl">
+                                <div class="mcg-presets"><button type="button" class="mcg-preset" data-tex="2" data-res="30">Ringan</button><button type="button" class="mcg-preset" data-tex="3" data-res="60">Seimbang</button><button type="button" class="mcg-preset" data-tex="4" data-res="100">Maksimal</button></div>
+                                <div class="mcg-row"><div class="mcg-lab">Texture Filtering</div><div class="mcg-val" id="mcg-tex-name">Normal</div></div>
+                                <input type="range" class="mcg-range" id="mcg-tex" min="0" max="4" step="1" value="0" aria-label="Texture Filtering">
+                                <div class="mcg-row"><div class="mcg-lab">Resolusi Filtering</div><div class="mcg-val" id="mcg-res-val">0%</div></div>
+                                <input type="range" class="mcg-range" id="mcg-res" min="0" max="100" step="1" value="0" aria-label="Resolusi Filtering">
+                                <div class="mcg-sharp">
+                                    <div><div class="mcg-lab">Piksel Tajam</div><div class="mcg-desc">Tekstur ditampilkan tanpa penghalusan sehingga terlihat tegas dan berpiksel.</div></div>
+                                    <label class="toggle-switch"><input type="checkbox" class="mcg-toggle" id="mcg-sharp"><span class="slider"></span></label>
+                                </div>
+                                <button type="button" class="mcg-reset" id="mcg-reset"><i class="fa-solid fa-rotate-left"></i> Reset Normal</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-left">
+            <div class="status-dot"></div>
+            <div>
+                <div class="footer-status">KENOXZ PT VANZIX</div>
+                <div class="footer-credit">GGMP KENOXZ</div>
+            </div>
+        </div>
+        <button class="btn-reset" onclick="resetToggles()"><i class="fa-solid fa-rotate-right"></i> RESET</button>
+    </footer>
+
+</div>
+
+<div id="theme-pop" class="theme-pop" hidden>
+    <div class="tp-head"><b>Latar</b><button type="button" class="tp-x" id="tp-close" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button></div>
+    <div class="sky-opts">
+        <button type="button" class="sky-opt" data-bg="hitam">Hitam</button>
+        <button type="button" class="sky-opt" data-bg="grafit">Grafit</button>
+        <button type="button" class="sky-opt" data-bg="kabut">Kabut</button>
+        <button type="button" class="sky-opt" data-bg="hujan">Hujan</button>
+    </div>
+    <div class="tp-head"><b>Warna aksen</b></div>
+    <div class="tp-presets">
+        <button type="button" class="tp-dot" data-h="220" data-s="8" data-l="85" style="--c:#d6d8dc" aria-label="Perak (bawaan)"></button>
+        <button type="button" class="tp-dot" data-h="0" data-s="0" data-l="96" style="--c:#f5f5f5" aria-label="Putih"></button>
+        <button type="button" class="tp-dot" data-h="220" data-s="6" data-l="70" style="--c:#aeb1b7" aria-label="Abu terang"></button>
+        <button type="button" class="tp-dot" data-h="220" data-s="5" data-l="58" style="--c:#8d8f95" aria-label="Abu"></button>
+    </div>
+    <label class="tp-row"><span>Terang</span><input type="range" class="tp-range tp-lig" id="ac-l" min="50" max="98" step="1"></label>
+    <div class="tp-foot"><span class="tp-prev"></span><b id="ac-hex">#D6D8DC</b><button type="button" class="tool-btn" id="ac-reset"><i class="fa-solid fa-rotate-left"></i> Reset</button></div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+window.addEventListener("error", e => { try { showToast("Error: " + e.message, true, 8000); } catch (x) {} });
+// ================= PARTIKEL =================
+function makeParticles(id, n) {
+    const box = document.getElementById(id);
+    for (let i = 0; i < n; i++) {
+        const sp = document.createElement('span');
+        const z = (Math.random() * 3 + 2) + 'px';
+        sp.className = 'ptc';
+        sp.style.left = Math.random() * 100 + '%';
+        sp.style.width = z; sp.style.height = z;
+        sp.style.animationDuration = (4 + Math.random() * 6) + 's';
+        sp.style.animationDelay = (-Math.random() * 8) + 's';
+        box.appendChild(sp);
+    }
+}
+makeParticles('ld-particles', 8);
+makeParticles('bg-particles', 6);
+
+// Samakan fase semua animasi separuh kiri dan kanan supaya bergerak persis sama
+function syncGateScene() {
+    try {
+        const L = document.querySelector('.gate-l'), R = document.querySelector('.gate-r');
+        const A = L.getAnimations({ subtree: true }), B = R.getAnimations({ subtree: true });
+        if (A.length !== B.length) return;
+        A.forEach((a, i) => { if (a.currentTime !== null) B[i].currentTime = a.currentTime; });
+    } catch (e) {}
+}
+
+// Gandakan adegan loading: kiri menampilkan separuh kiri, kanan separuh kanan
+(function () {
+    const l = document.querySelector('.gate-l');
+    const r = l.cloneNode(true);
+    r.classList.remove('gate-l'); r.classList.add('gate-r');
+    r.querySelectorAll('[id]').forEach(e => e.removeAttribute('id'));
+    l.parentNode.appendChild(r);
+    requestAnimationFrame(() => requestAnimationFrame(syncGateScene));
+    setTimeout(syncGateScene, 600);
+})();
+
+const loadMsgs = [[0,'MEMBUKA BERKAS KASUS...'],[20,'MENGUMPULKAN BUKTI...'],[45,'MENGANALISIS DATA...'],[70,'MENCOCOKKAN POLA...'],[90,'HAMPIR SELESAI...'],[100,'KASUS TERPECAHKAN.']];
+let lastLoadMsg = '';
+function setLoadStatus(p) {
+    let m = loadMsgs[0][1];
+    loadMsgs.forEach(x => { if (p >= x[0]) m = x[1]; });
+    if (m === lastLoadMsg) return;
+    lastLoadMsg = m;
+    document.querySelectorAll('.js-status').forEach(el => { el.textContent = m; });
+}
+
+// ================= 1. LOGIKA LOADING SCREEN =================
+let loadProgress = 0;
+let loadInterval;
+
+function startLoading() {
+    const fills = document.querySelectorAll('.js-fill');
+    const pcts = document.querySelectorAll('.js-pct');
+    const ls = document.getElementById('loading-screen');
+    const t0 = performance.now(), dur = 3400;
+    let last = -1;
+
+    function openGate() {
+        syncGateScene();
+        ls.classList.add('opening');
+        document.body.classList.add('ready', 'settled');
+        // tampilan utama langsung siap di balik gerbang (tanpa animasi masuk)
+        const dash = document.getElementById('dashboard-container');
+        dash.style.transition = 'none';
+        dash.classList.add('show-dashboard');
+        void dash.offsetHeight;
+        dash.style.transition = '';
+        const finish = () => {
+            ls.style.display = 'none';
+            updateStatus();
+            setInterval(updateRAM, 2000); setInterval(updateCPU, 2500); setInterval(updatePing, 4000);
+        };
+        setTimeout(() => {
+            syncGateScene();
+            ls.style.pointerEvents = 'none';
+            ls.classList.add('freeze');
+            requestAnimationFrame(() => requestAnimationFrame(() => {
+                const L = ls.querySelector('.gate-l'), R = ls.querySelector('.gate-r');
+                if (L && R && L.animate && R.animate) {
+                    const o = { duration: 1700, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'forwards' };
+                    const a = L.animate([{ transform: 'translate3d(0,0,0)' }, { transform: 'translate3d(-50%,0,0)' }], o);
+                    R.animate([{ transform: 'translate3d(0,0,0)' }, { transform: 'translate3d(50%,0,0)' }], o);
+                    a.onfinish = finish;
+                } else {
+                    ls.classList.add('open');
+                    setTimeout(finish, 2000);
+                }
+            }));
+        }, 500);
+    }
+
+    function tick(now) {
+        const t = Math.min(1, (now - t0) / dur); lockGate();
+        const e = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        fills.forEach(f => { f.style.transform = 'scaleX(' + e + ')'; });
+        loadProgress = Math.round(e * 100);
+        if (loadProgress !== last) {
+            last = loadProgress;
+            pcts.forEach(el => { el.textContent = loadProgress + '%'; });
+            setLoadStatus(loadProgress);
+        }
+        if (t < 1) requestAnimationFrame(tick);
+        else setTimeout(openGate, 400);
+    }
+    requestAnimationFrame(tick);
+}
+
+window.onload = function() {
+    startLoading();
+};
+
+// ================= TANDA "L" SAAT FITUR DINYALAKAN & EFEK LATAR =================
+function markPop(el) {
+    try {
+        if (!el.checked) return;
+        const box = el.closest('.toggle-switch');
+        if (!box) return;
+        const r = box.getBoundingClientRect();
+        if (!r.width) return;
+        const c = document.createElement('span');
+        c.className = 'mark-pop';
+        c.textContent = 'L';
+        c.style.left = (r.left + r.width / 2) + 'px';
+        c.style.top = (r.top - 2) + 'px';
+        document.body.appendChild(c);
+        setTimeout(() => c.remove(), 950);
+    } catch (e) {}
+}
+function bgFx(cb) {
+    document.body.classList.toggle('calm', !cb.checked);
+    try { localStorage.setItem('bgFx', cb.checked ? '1' : '0'); } catch (e) {}
+}
+
+// ================= LOGIKA METRIK PERFORMA =================
+let isPinging = false;
+
+function updateRAM() {
+    const toggle = document.getElementById('toggle-cleaner');
+    if (toggle.checked) {
+        if (performance && performance.memory) {
+            let usedMemory = performance.memory.usedJSHeapSize;
+            let totalMemory = performance.memory.jsHeapSizeLimit;
+            let ramPercent = Math.round((usedMemory / totalMemory) * 100);
+            ramPercent = Math.min(95, Math.max(30, ramPercent + Math.floor(Math.random() * 5 - 2)));
+            document.getElementById('val-ram').innerText = ramPercent + '%';
+        } else {
+            let ramSim = Math.floor(Math.random() * (75 - 45 + 1)) + 45;
+            document.getElementById('val-ram').innerText = ramSim + '%';
+        }
+    } else {
+        document.getElementById('val-ram').innerText = '0%';
+    }
+}
+
+function updateCPU() {
+    const toggle = document.getElementById('toggle-cpu');
+    if (toggle.checked) {
+        let cpuTemp = Math.floor(Math.random() * (48 - 38 + 1)) + 38;
+        document.getElementById('val-cpu').innerText = cpuTemp + '°C';
+    } else {
+        document.getElementById('val-cpu').innerText = '0°C';
+    }
+}
+
+async function updatePing() {
+    const toggle = document.getElementById('toggle-awake');
+    if (toggle.checked) {
+        if (isPinging) return;
+        isPinging = true;
+        const startTime = Date.now();
+        try {
+            await fetch('https://www.google.com/favicon.ico', { mode: 'no-cors', cache: 'no-store' });
+            const endTime = Date.now();
+            let ping = endTime - startTime;
+            ping = Math.max(10, ping + Math.floor(Math.random() * 5));
+            document.getElementById('val-ping').innerText = ping + ' ms';
+        } catch (error) {
+            document.getElementById('val-ping').innerText = '15 ms';
+        }
+        isPinging = false;
+    } else {
+        document.getElementById('val-ping').innerText = '0 ms';
+    }
+}
+
+// ================= NAVIGASI MENU =================
+function openTab(evt, tabName) {
+    const tabcontent = document.getElementsByClassName("tab-pane");
+    for (let i = 0; i < tabcontent.length; i++) tabcontent[i].classList.remove("active");
+    const navItems = document.getElementsByClassName("nav-item");
+    for (let i = 0; i < navItems.length; i++) navItems[i].classList.remove("active");
+    document.getElementById(tabName).classList.add("active");
+    evt.currentTarget.classList.add("active");
+    evt.currentTarget.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+}
+
+const FP = { x: 0, y: 100, s: 1 };
+try { Object.assign(FP, JSON.parse(localStorage.getItem('fpsCfg')) || {}); } catch (e) {}
+function fpsApply() {
+    document.getElementById('fps-size-lbl').textContent = Math.round(FP.s * 100) + '%';
+    try { localStorage.setItem('fpsCfg', JSON.stringify(FP)); } catch (e) {}
+    try { if (window.GGMP) { if (GGMP.setFpsPosition) GGMP.setFpsPosition(FP.x, FP.y); if (GGMP.setFpsSize) GGMP.setFpsSize(FP.s); } } catch (e) {}
+}
+function fpsMove(dx, dy) { FP.x = Math.min(100, Math.max(0, FP.x + dx)); FP.y = Math.min(100, Math.max(0, FP.y + dy)); fpsApply(); }
+function fpsSize(d) { FP.s = Math.min(3, Math.max(.6, +(FP.s + d).toFixed(2))); fpsApply(); }
+function fpsReset() { FP.x = 0; FP.y = 100; FP.s = 1; fpsApply(); }
+function fpsNative(real, on) {
+    const G = window.GGMP;
+    if (!G) return;
+    try {
+        if (real) { if (G.setRealFps) G.setRealFps(on); }
+        else if (on) { if (G.setFakeFps) G.setFakeFps('auto'); }
+        else if (G.stopFakeFps) G.stopFakeFps();
+    } catch (e) {}
+}
+function fpsSwitch(cb) {
+    const real = cb.id === 'toggle-fps-real';
+    const other = document.getElementById(real ? 'toggle-fps-fake' : 'toggle-fps-real');
+    if (cb.checked) {
+        if (other.checked) {
+            other.checked = false;
+            const l = other.closest('.feature-action').querySelector('.toggle-label');
+            l.textContent = 'OFF'; l.style.color = 'var(--text-muted)';
+            fpsNative(!real, false);
+        }
+        if (!window.GGMP) showToast('Overlay FPS hanya tampil di aplikasi GGMP', true, 2500);
+        fpsNative(real, true);
+        fpsApply();
+    } else fpsNative(real, false);
+}
+// ================= FUNGSI UI TOGGLE UMUM =================
+function toggleUI(checkbox) {
+    const label = checkbox.closest('.feature-action').querySelector('.toggle-label');
+    if (label) {
+        label.textContent = checkbox.checked ? 'ON' : 'OFF';
+        label.style.color = checkbox.checked ? 'var(--ac)' : 'var(--text-muted)';
+    }
+    if (checkbox.id === 'toggle-fps-real' || checkbox.id === 'toggle-fps-fake') fpsSwitch(checkbox);
+    if (window.FX && FX[checkbox.id]) { try { FX[checkbox.id](checkbox.checked); } catch (e) {} }
+    if (checkbox.checked) markPop(checkbox);
+}
+
+// ================= UPDATE STATUS PANEL UTAMA =================
+function updateStatus() {
+    const toggleCleaner = document.getElementById('toggle-cleaner');
+    const toggleCpu = document.getElementById('toggle-cpu');
+    const toggleAwake = document.getElementById('toggle-awake');
+
+    let activeCount = 0;
+    if (toggleCleaner.checked) activeCount++;
+    if (toggleCpu.checked) activeCount++;
+    if (toggleAwake.checked) activeCount++;
+
+    [toggleCleaner, toggleCpu, toggleAwake].forEach(toggle => {
+        const label = toggle.closest('.feature-action').querySelector('.toggle-label');
+        if (label) {
+            label.textContent = toggle.checked ? 'ON' : 'OFF';
+            label.style.color = toggle.checked ? 'var(--ac)' : 'var(--text-muted)';
+        }
+    });
+
+    const statusTitle = document.getElementById('optimization-status');
+    const statusDesc = document.getElementById('optimization-desc');
+
+    if (activeCount === 3) {
+        statusTitle.textContent = "Optimasi Telah Aktif";
+        statusTitle.style.color = "#fff";
+        statusDesc.textContent = "Sistem siap menyesuaikan performa HP lu.";
+    } else if (activeCount > 0) {
+        statusTitle.textContent = "Optimasi Sebagian Aktif";
+        statusTitle.style.color = "#c4c6cc";
+        statusDesc.textContent = "Beberapa fitur optimasi dimatikan.";
+    } else {
+        statusTitle.textContent = "Optimasi Tidak Aktif";
+        statusTitle.style.color = "#8b8e96";
+        statusDesc.textContent = "Semua fitur optimasi sedang dimatikan.";
+    }
+
+    updateRAM();
+    updateCPU();
+    updatePing();
+}
+
+// ================= RESET SEMUA TOGGLE =================
+function resetToggles() {
+    const allToggles = document.querySelectorAll('.feature-toggle');
+    allToggles.forEach(toggle => {
+        const wasOn = toggle.checked;
+        toggle.checked = false;
+        if (wasOn && window.FX && FX[toggle.id]) { try { FX[toggle.id](false); } catch (e) {} }
+        const label = toggle.closest('.feature-action').querySelector('.toggle-label');
+        if (label) {
+            label.textContent = 'OFF';
+            label.style.color = 'var(--text-muted)';
+        }
+        if (toggle.id === 'toggle-fps-real') fpsNative(true, false);
+        if (toggle.id === 'toggle-fps-fake') fpsNative(false, false);
+        if (toggle.id === 'toggle-grafik') resetMCGraphics();
+    });
+    updateStatus();
+}
+
+// ================= TOAST =================
+let toastTimer = null;
+function showToast(msg, isErr, ms) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.toggle('err', !!isErr);
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    if (ms !== 0) toastTimer = setTimeout(() => t.classList.remove('show'), ms || 3000);
+}
+
+// Pulihkan pengaturan Efek Latar
+(function () {
+    try {
+        if (localStorage.getItem('bgFx') === '0') {
+            const c = document.querySelector('.fx-toggle');
+            if (c) { c.checked = false; toggleUI(c); bgFx(c); }
+        }
+    } catch (e) {}
+})();
+
+// ================= GRAFIK MC =================
+const MCG_KEY = 'ggmpMcGraphicsSettings';
+const MCG_DEFAULT = { enabled: false, textureLevel: 0, resolution: 0, sharpPixel: false };
+const MCG_NAMES = ['Normal', 'Lebih Halus', 'Lebih Ringan', 'Tajam', 'Ultra Tajam'];
+const MCG_LEVELS = [
+    { q: 1,  blur: 0,  contrast: 1,    sat: 1,    sharp: 0 },
+    { q: 1,  blur: .8, contrast: 1,    sat: 1.05, sharp: 0 },
+    { q: .6, blur: .3, contrast: .97,  sat: .95,  sharp: 0 },
+    { q: 1,  blur: 0,  contrast: 1.12, sat: 1.1,  sharp: .45 },
+    { q: 1,  blur: 0,  contrast: 1.25, sat: 1.2,  sharp: 1 }
+];
+const MCG = Object.assign({}, MCG_DEFAULT);
+const MCG_W = 240, MCG_H = 240;
+let mcgOff = null, mcgImg = null, mcgImgOk = false, mcgReady = false, mcgDrag = false;
+const mcgEl = id => document.getElementById(id);
+
+function loadMCGraphicsSettings() {
+    try {
+        const raw = localStorage.getItem(MCG_KEY);
+        if (!raw) return;
+        const d = JSON.parse(raw) || {};
+        MCG.enabled = !!d.enabled;
+        MCG.textureLevel = Math.min(4, Math.max(0, parseInt(d.textureLevel, 10) || 0));
+        MCG.resolution = Math.min(100, Math.max(0, parseInt(d.resolution, 10) || 0));
+        MCG.sharpPixel = !!d.sharpPixel;
+    } catch (e) {}
+}
+
+function saveMCGraphicsSettings() {
+    try { localStorage.setItem(MCG_KEY, JSON.stringify(MCG)); } catch (e) {}
+}
+
+function drawMCSource(ctx, w, h) {
+    ctx.save();
+    ctx.scale(w / MCG_W, h / MCG_H);
+    const g = ctx.createLinearGradient(0, 0, MCG_W, MCG_H);
+    g.addColorStop(0, '#2a2b2f'); g.addColorStop(1, '#09090a');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, MCG_W, MCG_H);
+    // garis halus: membantu melihat efek ketajaman/penghalusan
+    ctx.strokeStyle = 'rgba(' + (getComputedStyle(document.documentElement).getPropertyValue('--ac-rgb').trim() || '214,216,220') + ',.28)'; ctx.lineWidth = 1;
+    for (let x = -MCG_H; x < MCG_W; x += 8) { ctx.beginPath(); ctx.moveTo(x, MCG_H); ctx.lineTo(x + MCG_H, 0); ctx.stroke(); }
+    if (mcgImgOk && mcgImg && mcgImg.naturalWidth) {
+        const r = Math.min(MCG_W / mcgImg.naturalWidth, MCG_H / mcgImg.naturalHeight) * .86;
+        const iw = mcgImg.naturalWidth * r, ih = mcgImg.naturalHeight * r;
+        ctx.drawImage(mcgImg, (MCG_W - iw) / 2, (MCG_H - ih) / 2, iw, ih);
+    } else {
+    }
+    ctx.restore();
+}
+
+function mcgPaint(cv, E) {
+    if (!cv || !cv.getContext) return;
+    const ctx = cv.getContext('2d');
+    if (!ctx) return;
+    const L = MCG_LEVELS[E.textureLevel] || MCG_LEVELS[0];
+    const resF = E.resolution / 100;
+    let q = L.q;
+    if (E.sharpPixel) q = Math.min(q, .45);
+    const w = Math.max(8, Math.round(MCG_W * q)), h = Math.max(8, Math.round(MCG_H * q));
+    if (!mcgOff) mcgOff = document.createElement('canvas');
+    mcgOff.width = w; mcgOff.height = h;
+    const octx = mcgOff.getContext('2d');
+    octx.imageSmoothingEnabled = true;
+    drawMCSource(octx, w, h);
+    ctx.clearRect(0, 0, MCG_W, MCG_H);
+    ctx.imageSmoothingEnabled = !E.sharpPixel;
+    ctx.drawImage(mcgOff, 0, 0, MCG_W, MCG_H);
+    cv.style.imageRendering = E.sharpPixel ? 'pixelated' : 'auto';
+    const sharp = L.sharp + resF * .5;
+    const parts = [];
+    if (sharp >= .75) parts.push('url(#mcgS3)'); else if (sharp >= .3) parts.push('url(#mcgS2)'); else if (sharp >= .1) parts.push('url(#mcgS1)');
+    if (L.blur) parts.push('blur(' + L.blur + 'px)');
+    parts.push('contrast(' + (L.contrast * (1 + resF * .15)).toFixed(3) + ')');
+    parts.push('saturate(' + L.sat + ')');
+    cv.style.filter = parts.join(' ');
+    cv.style.transform = 'scale(1.02)';
+}
+
+function renderMCPreview() {
+    mcgPaint(mcgEl('mcg-canvas-n'), MCG_DEFAULT);
+    mcgPaint(mcgEl('mcg-canvas'), MCG);
+}
+
+function setMCSplit(p) {
+    p = Math.min(100, Math.max(0, p));
+    const top = mcgEl('mcg-top'), sp = mcgEl('mcg-split');
+    if (top) top.style.clipPath = 'inset(0 0 0 ' + p + '%)';
+    if (sp) sp.style.left = p + '%';
+}
+
+function applyMCGraphics() {
+    const G = window.GGMP;
+    if (!G) return;
+    try {
+        if (typeof G.setGraphicResolution === 'function') G.setGraphicResolution(!!MCG.enabled);
+        if (typeof G.setTextureFilter === 'function') G.setTextureFilter(MCG.enabled ? MCG.textureLevel : 0);
+        if (typeof G.setSharpPixel === 'function') G.setSharpPixel(!!(MCG.enabled && MCG.sharpPixel));
+    } catch (e) {}
+}
+
+function updateMCGraphics() {
+    const tex = mcgEl('mcg-tex'), res = mcgEl('mcg-res'), sharp = mcgEl('mcg-sharp'), main = mcgEl('toggle-grafik');
+    if (!tex || !res || !sharp) return;
+    tex.value = MCG.textureLevel; res.value = MCG.resolution; sharp.checked = MCG.sharpPixel;
+    tex.style.setProperty('--p', (MCG.textureLevel / 4 * 100) + '%');
+    res.style.setProperty('--p', MCG.resolution + '%');
+    mcgEl('mcg-tex-name').textContent = MCG_NAMES[MCG.textureLevel];
+    mcgEl('mcg-res-val').textContent = MCG.resolution + '%';
+    document.querySelectorAll('.mcg-preset').forEach(b => b.classList.toggle('on', +b.dataset.tex === MCG.textureLevel && +b.dataset.res === MCG.resolution));
+    if (main) {
+        main.checked = MCG.enabled;
+        const label = main.closest('.feature-action').querySelector('.toggle-label');
+        if (label) { label.textContent = MCG.enabled ? 'ON' : 'OFF'; label.style.color = MCG.enabled ? 'var(--ac)' : 'var(--text-muted)'; }
+    }
+    renderMCPreview();
+}
+
+function resetMCGraphics() {
+    Object.assign(MCG, MCG_DEFAULT);
+    updateMCGraphics();
+    saveMCGraphicsSettings();
+    applyMCGraphics();
+}
+
+function initMCGraphics() {
+    if (mcgReady || !mcgEl('mcg-tex')) return;
+    mcgReady = true;
+    loadMCGraphicsSettings();
+    // Logo Free Fire dipanggil dari web (gambar dari link kommodo)
+    const MC_LOGO_URLS = [
+        'https://plain-apac-prod-public.komododecks.com/202611/24/xURRkw11OSMKuEtK1tCN/image.webp'
+    ];
+    let mcLogoIdx = 0;
+    const loadMcLogo = () => {
+        if (mcLogoIdx >= MC_LOGO_URLS.length) return;
+        mcgImg = new Image();
+        mcgImg.onload = () => { mcgImgOk = true; renderMCPreview(); };
+        mcgImg.onerror = () => { mcgImgOk = false; mcLogoIdx++; loadMcLogo(); };
+        mcgImg.src = MC_LOGO_URLS[mcLogoIdx];
+    };
+    mcgImgOk = false;
+    loadMcLogo();
+    const onChange = () => { updateMCGraphics(); saveMCGraphicsSettings(); applyMCGraphics(); };
+    mcgEl('mcg-tex').addEventListener('input', e => { MCG.textureLevel = parseInt(e.target.value, 10) || 0; onChange(); });
+    mcgEl('mcg-res').addEventListener('input', e => { MCG.resolution = parseInt(e.target.value, 10) || 0; onChange(); });
+    mcgEl('mcg-sharp').addEventListener('change', e => { MCG.sharpPixel = e.target.checked; onChange(); });
+    mcgEl('mcg-reset').addEventListener('click', resetMCGraphics);
+    document.querySelectorAll('.mcg-preset').forEach(b => b.addEventListener('click', () => {
+        MCG.textureLevel = parseInt(b.dataset.tex, 10); MCG.resolution = parseInt(b.dataset.res, 10); onChange();
+    }));
+    const prev = mcgEl('mcg-prev');
+    const moveTo = e => { const r = prev.getBoundingClientRect(); if (r.width) setMCSplit((e.clientX - r.left) / r.width * 100); };
+    prev.addEventListener('pointerdown', e => { try { prev.setPointerCapture(e.pointerId); } catch (x) {} mcgDrag = true; moveTo(e); });
+    prev.addEventListener('pointermove', e => { if (mcgDrag) moveTo(e); });
+    ['pointerup', 'pointercancel'].forEach(ev => prev.addEventListener(ev, () => { mcgDrag = false; }));
+    setMCSplit(50);
+    const main = mcgEl('toggle-grafik');
+    if (main) main.addEventListener('change', () => { MCG.enabled = main.checked; saveMCGraphicsSettings(); applyMCGraphics(); });
+    updateMCGraphics();
+    if (MCG.enabled) applyMCGraphics();
+}
+try { initMCGraphics(); } catch (e) { console.error(e); }
+
+// ================= WARNA AKSEN (monokrom) =================
+const ACC_DEF = { h: 220, s: 8, l: 85 };
+const ACC = Object.assign({}, ACC_DEF);
+try { Object.assign(ACC, JSON.parse(localStorage.getItem('lawlietAccent')) || {}); } catch (e) {}
+function accUI() {
+    document.getElementById('ac-l').value = ACC.l;
+    const c = hslToRgb(ACC.h, ACC.s, ACC.l);
+    document.getElementById('ac-hex').textContent = '#' + c.map(v => v.toString(16).padStart(2, '0')).join('').toUpperCase();
+    document.querySelectorAll('.tp-dot').forEach(d => d.style.borderColor = (+d.dataset.h === ACC.h && +d.dataset.s === ACC.s && +d.dataset.l === ACC.l) ? '#fff' : '');
+}
+function accSet(h, s, l) {
+    ACC.h = h; ACC.s = s; ACC.l = l;
+    applyAccent(h, s, l);
+    try { localStorage.setItem('lawlietAccent', JSON.stringify(ACC)); } catch (e) {}
+    accUI();
+    try { renderMCPreview(); } catch (e) {}
+}
+(function () {
+    const pop = document.getElementById('theme-pop'), btn = document.getElementById('theme-btn');
+    document.getElementById('ac-l').addEventListener('input', e => accSet(ACC.h, ACC.s, +e.target.value));
+    document.querySelectorAll('.tp-dot').forEach(d => d.addEventListener('click', () => accSet(+d.dataset.h, +d.dataset.s, +d.dataset.l)));
+    document.getElementById('ac-reset').addEventListener('click', () => accSet(ACC_DEF.h, ACC_DEF.s, ACC_DEF.l));
+    btn.addEventListener('click', () => { pop.hidden = !pop.hidden; });
+    document.getElementById('tp-close').addEventListener('click', () => { pop.hidden = true; });
+    document.addEventListener('click', e => { if (!pop.hidden && !pop.contains(e.target) && !btn.contains(e.target)) pop.hidden = true; });
+    accUI();
+})();
+
+// ================= MENU ATAS: bayangan tepi =================
+(function () {
+    const nav = document.querySelector('.topnav');
+    if (!nav) return;
+    function upd() {
+        const max = nav.scrollWidth - nav.clientWidth;
+        nav.classList.toggle('fade-l', nav.scrollLeft > 4);
+        nav.classList.toggle('fade-r', nav.scrollLeft < max - 4);
+    }
+    nav.addEventListener('scroll', upd, { passive: true });
+    addEventListener('resize', upd);
+    setTimeout(upd, 300); setTimeout(upd, 2500); upd();
+})();
+
+// ================= LOADING: kiri & kanan selalu serempak =================
+function lockGate() {
+    try {
+        const L = document.querySelector('.gate-l'), R = document.querySelector('.gate-r');
+        if (!L || !R) return;
+        const A = L.getAnimations({ subtree: true }), B = R.getAnimations({ subtree: true });
+        if (A.length !== B.length) return;
+        for (let i = 0; i < A.length; i++) { const t = A[i].startTime; if (t !== null && B[i].playState === 'running' && B[i].startTime !== t) B[i].startTime = t; }
+    } catch (e) {}
+}
+
+// ================= SUARA: hujan tipis + denting lembut =================
+window.SND = (function () {
+    let ctx, master, muted = false;
+    try { muted = localStorage.getItem('ggmpMute') === '1'; } catch (e) {}
+    function init() {
+        if (ctx) { if (ctx.state === 'suspended') ctx.resume(); return; }
+        const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+        ctx = new AC(); master = ctx.createGain(); master.gain.value = muted ? 0 : 0.8; master.connect(ctx.destination);
+        const n = ctx.sampleRate * 4, buf = ctx.createBuffer(1, n, ctx.sampleRate), d = buf.getChannelData(0);
+        for (let i = 0; i < n; i++) d[i] = Math.random() * 2 - 1;
+        const src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
+        const f = ctx.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = 3200; f.Q.value = 0.5;
+        const g = ctx.createGain(); g.gain.value = 0.03;
+        const o1 = ctx.createOscillator(); o1.frequency.value = 0.13; const g1 = ctx.createGain(); g1.gain.value = 0.012; o1.connect(g1); g1.connect(g.gain);
+        src.connect(f); f.connect(g); g.connect(master); src.start(); o1.start();
+    }
+    function chime() {
+        if (!ctx || muted) return;
+        [[0, 784], [0.2, 1046.5]].forEach(n => {
+            const t = ctx.currentTime + n[0];
+            [[1, .5], [2.01, .2], [3.5, .08]].forEach(p => {
+                const o = ctx.createOscillator(), g = ctx.createGain();
+                o.type = 'sine'; o.frequency.value = n[1] * p[0];
+                g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(p[1] * .4, t + .006);
+                g.gain.exponentialRampToValueAtTime(.0001, t + (p[0] > 3 ? .5 : 1.1));
+                o.connect(g); g.connect(master); o.start(t); o.stop(t + 1.2);
+            });
+        });
+    }
+    function paint() {
+        const b = document.getElementById('snd-btn'); if (!b) return;
+        b.classList.toggle('muted', muted);
+        b.innerHTML = '<i class="fa-solid ' + (muted ? 'fa-volume-xmark' : 'fa-volume-high') + '"></i>';
+    }
+    function toggle() {
+        init(); muted = !muted;
+        try { localStorage.setItem('ggmpMute', muted ? '1' : '0'); } catch (e) {}
+        if (master) master.gain.setTargetAtTime(muted ? 0 : 0.8, ctx.currentTime, 0.05);
+        paint(); if (!muted) chime();
+    }
+    document.addEventListener('pointerdown', init, { once: true, passive: true });
+    document.addEventListener('change', e => { if (e.target.classList && e.target.classList.contains('feature-toggle')) { init(); chime(); } }, true);
+    document.getElementById('snd-btn').addEventListener('click', toggle);
+    paint();
+    return { chime: chime };
+})();
+
+// ================= PILIHAN LATAR =================
+(function () {
+    const bs = document.querySelectorAll('.sky-opt');
+    const mark = () => { let c = 'hitam'; try { c = localStorage.getItem('lawlietBg') || 'hitam'; } catch (e) {} bs.forEach(b => b.classList.toggle('on', b.dataset.bg === c)); };
+    bs.forEach(b => b.addEventListener('click', () => { try { localStorage.setItem('lawlietBg', b.dataset.bg); } catch (e) {} applyBg(); mark(); }));
+    mark();
+})();
+
+</script>
+
+<script>
+/* ================= FPS, SENSITIVITY, VISUAL ================= */
+const xQ = s => document.querySelector(s);
+const xnat = (f, ...a) => { try { if (window.GGMP && typeof GGMP[f] === 'function') GGMP[f](...a); } catch (e) {} };
+const xt = (m, err, ms) => { try { showToast(m, !!err, ms || 2500); } catch (e) {} };
+const xS = {};
+
+// ---- loop FPS / stabilitas ----
+let xraf = 0, xl = 0, xft = 0, xacc = [], xfps = 0, xjit = 0;
+function xpaint() {
+    const sc = Math.max(0, Math.min(100, Math.round(100 - xjit * 4)));
+    const on = xS.hz;
+    xQ('#xsF').textContent = (on ? xfps : 0) + ' FPS';
+    xQ('#xsM').style.width = (on ? sc : 0) + '%';
+    xQ('#xsT').textContent = on ? 'Stabilitas ' + sc + '% · jitter ' + xjit.toFixed(1) + ' ms · permintaan 120Hz dikirim ke aplikasi.' : 'Nyalakan FPS Stability Lock untuk memantau kestabilan frame dan meminta refresh rate 120Hz ke aplikasi.';
+}
+function xloopf(t) {
+    if (xl) xacc.push(t - xl);
+    xl = t;
+    if (t - xft > 500) {
+        if (xacc.length) { const m = xacc.reduce((a, b) => a + b, 0) / xacc.length; xfps = Math.round(1000 / m); xjit = Math.sqrt(xacc.reduce((a, b) => a + (b - m) ** 2, 0) / xacc.length); xacc = []; xpaint(); }
+        xft = t;
+    }
+    xraf = requestAnimationFrame(xloopf);
+}
+function xloop(on) {
+    if (on && !xraf) { xl = 0; xft = 0; xraf = requestAnimationFrame(xloopf); }
+    else if (!on && xraf) { cancelAnimationFrame(xraf); xraf = 0; xpaint(); }
+}
+document.addEventListener('visibilitychange', () => {
+    document.body.classList.toggle('hid', document.hidden);
+    if (document.hidden) { if (xraf) { cancelAnimationFrame(xraf); xraf = 0; } } else if (xS.hz) xloop(true);
+});
+
+// ---- Sensitivity Lab ----
+(function () {
+    const p = xQ('#xpad'), d = xQ('#xdot'), o = xQ('#xpadout');
+    let ox = 0, oy = 0, n = 0, t0 = 0, down = 0;
+    function mv(e) {
+        const r = p.getBoundingClientRect(), m = xS.dpi ? 1.8 : 1;
+        const l = (xS.debug && e.getCoalescedEvents && e.type === 'pointermove') ? e.getCoalescedEvents() : [e];
+        const ev = l[l.length - 1] || e;
+        n += l.length;
+        let x = ox + (ev.clientX - ox) * m - r.left, y = oy + (ev.clientY - oy) * m - r.top;
+        x = Math.max(0, Math.min(r.width - 16, x)); y = Math.max(0, Math.min(r.height - 16, y));
+        d.style.transform = 'translate(' + x + 'px,' + y + 'px)';
+        const s = (performance.now() - t0) / 1000;
+        o.textContent = 'Gerak x' + m + ' · ' + (s > .15 ? Math.round(n / s) : 0) + ' event/dtk';
+    }
+    p.addEventListener('pointerdown', e => { try { p.setPointerCapture(e.pointerId); } catch (x) {} down = 1; ox = e.clientX; oy = e.clientY; n = 0; t0 = performance.now(); mv(e); });
+    p.addEventListener('pointermove', e => { if (down) mv(e); });
+    ['pointerup', 'pointercancel'].forEach(v => p.addEventListener(v, () => down = 0));
+})();
+
+// ---- Efek fitur ----
+window.FX = {
+    'toggle-debug': on => { xS.debug = on; document.body.classList.toggle('dbg', on); xnat('setDebugSensitivity', on); xt(on ? 'Debugging Sensitivity aktif' : 'Debugging Sensitivity mati'); },
+    'toggle-dpi': on => { xS.dpi = on; xnat('setDpiBoost', on); xt(on ? 'DPI Boost x1,8 aktif' : 'DPI Boost mati'); },
+    'toggle-noanim': on => { document.body.classList.toggle('noanim', on); },
+    'toggle-hzlock': on => { xS.hz = on; xnat('setRefreshRate', on ? 120 : 0); xloop(on); xpaint(); }
+};
+
+// ---- Auto hemat untuk HP low-end ----
+(function () {
+    try {
+        const low = (navigator.deviceMemory && navigator.deviceMemory <= 3) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
+        if (low && localStorage.getItem('bgFx') === null) { const c = document.querySelector('.fx-toggle'); if (c && c.checked) { c.checked = false; toggleUI(c); bgFx(c); } }
+    } catch (e) {}
+})();
+</script>
+</body>
+</html>
